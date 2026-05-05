@@ -1,0 +1,32 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Social Media</title>
+</head>
+<body>
+    
+
+        <h1>Create a Post</h1>
+
+        <div id="container">
+
+            <label for="imageurl">Post Link:</label><br>
+            <input type="url" id="imageurl" name="imageurl"/>
+            <br>
+            <label for="postDescription">Post Description:</label><br>
+             <textarea id="postDescription"></textarea><br>
+             <label><button  id="submit" onclick="addPost()">Create Post</button></label>
+        </div>
+        <br><br>
+
+        <h1>Posts</h1>
+        <div id="imageGeneration"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
